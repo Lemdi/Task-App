@@ -1,0 +1,32 @@
+<div class="task-item" [class.completed]="task.status === 'completed'">
+  <div class="task-header">
+    <div class="task-title-section">
+      <h3 class="task-title" (click)="onClick()">{{ task.title }}</h3>
+      <div class="task-badges">
+        <span class="badge priority-badge" [style.backgroundColor]="getPriorityColor()">
+          {{ task.priority }}
+        </span>
+        <span class="badge status-badge" [style.backgroundColor]="getStatusColor()">
+          {{ getStatusLabel() }}
+        </span>
+        <span *ngIf="isOverdue()" class="badge overdue-badge">Overdue</span>
+      </div>
+    </div>
+    <button class="delete-btn" (click)="onDelete()" title="Delete task">×</button>
+  </div>
+
+  <p class="task-description">{{ task.description }}</p>
+
+  <div class="task-footer">
+    <div class="due-date" *ngIf="task.dueDate">
+      <span class="label">Due:</span>
+      <span class="date" [class.overdue]="isOverdue()">{{ formatDate(task.dueDate) }}</span>
+    </div>
+
+    <select class="status-select" [value]="task.status" (change)="onStatusChange($any($event.target).value)">
+      <option value="pending">Pending</option>
+      <option value="in-progress">In Progress</option>
+      <option value="completed">Completed</option>
+    </select>
+  </div>
+</div>

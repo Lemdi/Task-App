@@ -1,0 +1,160 @@
+.task-item {
+  padding: 15px;
+  background-color: #ffffff;
+  border: 2px solid #cccccc;
+  border-radius: 0px;
+  box-shadow: none;
+  transition: none;
+}
+
+.task-item:hover {
+  box-shadow: none;
+  border-color: #999999;
+}
+
+.task-item.completed {
+  background-color: #dddddd;
+  opacity: 1;
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.task-title-section {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+}
+
+.task-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+  color: #000000;
+  cursor: pointer;
+  transition: none;
+  font-family: Arial;
+}
+
+.task-item.completed .task-title {
+  text-decoration: line-through;
+  color: #666666;
+}
+
+.task-title:hover {
+  color: #000000;
+}
+
+.task-badges {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 0px;
+  font-size: 11px;
+  font-weight: bold;
+  color: white;
+  text-transform: uppercase;
+  border: 1px solid #000000;
+}
+
+.priority-badge {
+  background-color: #ff0000;
+}
+
+.status-badge {
+  background-color: #0066ff;
+}
+
+.overdue-badge {
+  background-color: #cc0000;
+}
+
+.delete-btn {
+  padding: 5px 10px;
+  background-color: #ff0000;
+  border: 1px solid #990000;
+  font-size: 14px;
+  color: white;
+  cursor: pointer;
+  transition: none;
+  line-height: 1;
+  font-weight: bold;
+  font-family: Arial;
+}
+
+.delete-btn:hover {
+  background-color: #ff3333;
+}
+
+.task-description {
+  margin: 10px 0;
+  color: #333333;
+  font-size: 14px;
+  line-height: 1.5;
+  font-family: Arial;
+}
+
+.task-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 2px solid #cccccc;
+  flex-wrap: wrap;
+}
+
+.due-date {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+}
+
+.due-date .label {
+  color: #666666;
+  font-weight: bold;
+  font-family: Arial;
+}
+
+.due-date .date {
+  color: #000000;
+  font-weight: bold;
+  font-family: Arial;
+}
+
+.due-date .date.overdue {
+  color: #cc0000;
+  font-weight: bold;
+}
+
+.status-select {
+  padding: 5px 8px;
+  border: 2px solid #999999;
+  border-radius: 0px;
+  font-size: 12px;
+  background-color: #ffffff;
+  cursor: pointer;
+  transition: none;
+  font-weight: bold;
+  font-family: Arial;
+}
+
+.status-select:hover {
+  border-color: #666666;
+}
+
+.status-select:focus {
+  outline: 2px solid #ffff00;
+}

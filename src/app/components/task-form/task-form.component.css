@@ -1,0 +1,118 @@
+.task-form-container {
+  padding: 20px;
+  background-color: #ffffff;
+  border: 2px solid #cccccc;
+  border-radius: 0px;
+  box-shadow: none;
+  margin-bottom: 30px;
+}
+
+.task-form-container h2 {
+  margin: 0 0 20px 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: #000000;
+  font-family: Arial;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.form-group label {
+  font-weight: bold;
+  font-size: 13px;
+  color: #000000;
+  font-family: Arial;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  padding: 8px 10px;
+  border: 2px solid #999999;
+  border-radius: 0px;
+  font-size: 13px;
+  font-family: Arial;
+  transition: none;
+  background-color: #ffffff;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: 2px solid #ffff00;
+  border-color: #999999;
+  background-color: #ffffff;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+  color: #000000;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+@media (max-width: 640px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 10px 20px;
+  border: 2px solid #000000;
+  border-radius: 0px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: none;
+  min-width: 100px;
+  font-family: Arial;
+}
+
+.btn-primary {
+  background-color: #0066ff;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #0052cc;
+}
+
+.btn-primary:active {
+  background-color: #003d99;
+}
+
+.btn-secondary {
+  background-color: #999999;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #666666;
+}
+
+.btn-secondary:active {
+  background-color: #333333;
+}

@@ -1,0 +1,47 @@
+<div class="task-list-container">
+  <div class="filters-section">
+    <div class="filter-group">
+      <label>Status:</label>
+      <select [value]="filterStatus()" (change)="setFilterStatus($any($event.target).value)">
+        <option value="all">All</option>
+        <option value="pending">Pending</option>
+        <option value="in-progress">In Progress</option>
+        <option value="completed">Completed</option>
+      </select>
+    </div>
+
+    <div class="filter-group">
+      <label>Priority:</label>
+      <select [value]="filterPriority()" (change)="setFilterPriority($any($event.target).value)">
+        <option value="all">All</option>
+        <option value="high">High</option>
+        <option value="medium">Medium</option>
+        <option value="low">Low</option>
+      </select>
+    </div>
+
+    <div class="filter-group">
+      <label>Sort by:</label>
+      <select [value]="sortBy()" (change)="setSortBy($any($event.target).value)">
+        <option value="dueDate">Due Date</option>
+        <option value="priority">Priority</option>
+        <option value="created">Created</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="tasks-section">
+    <div *ngIf="filteredTasks().length === 0" class="empty-state">
+      <p>No tasks found. Create your first task to get started!</p>
+    </div>
+
+    <div *ngFor="let task of filteredTasks()" class="task-wrapper">
+      <app-task-item
+        [task]="task"
+        (deleted)="onTaskDeleted($event)"
+        (updated)="onTaskUpdated($event)"
+        (selected)="onTaskSelected($event)">
+      </app-task-item>
+    </div>
+  </div>
+</div>
